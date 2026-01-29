@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research Proposals Archive</title>
+    <meta name="description" content="Collection of research proposals by your name">
+    <meta name="keywords" content="research, proposals, academic, documents">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <h1>Research Proposals Archive</h1>
+                <p class="subtitle">A curated collection of academic research proposals with full-text viewing capability</p>
+                
+                <div class="stats">
+                    <div class="stat">
+                        <span class="number" id="totalCount">8</span>
+                        <span>Total Proposals</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number" id="totalWords">15.1k</span>
+                        <span>Total Words</span>
+                    </div>
+                    <div class="stat">
+                        <span class="number">6</span>
+                        <span>Years Covered</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Search and Filter Section -->
+        <section class="search-section">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search proposals by title, content, or keywords... (Ctrl+K to focus)">
+            </div>
+            
+            <div class="filters">
+                <button class="filter-btn active" data-filter="recent">
+                    <i class="fas fa-sort-amount-down"></i> Most Recent
+                </button>
+                <button class="filter-btn" data-filter="oldest">
+                    <i class="fas fa-sort-amount-up"></i> Oldest First
+                </button>
+                <button class="filter-btn" data-filter="longest">
+                    <i class="fas fa-file-alt"></i> Longest
+                </button>
+                <button class="filter-btn" data-filter="shortest">
+                    <i class="fas fa-file"></i> Shortest
+                </button>
+                <div style="flex-grow: 1;"></div>
+                <button class="filter-btn" onclick="location.reload()" title="Reset filters">
+                    <i class="fas fa-redo"></i> Reset
+                </button>
+            </div>
+        </section>
+
+        <!-- Proposals Grid -->
+        <section id="proposalsGrid" class="proposals-grid">
+            <!-- Proposals will be dynamically inserted here -->
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Research Proposals Archive</h3>
+                    <p class="copyright">© 2024 Your Name • Last updated: January 29, 2026</p>
+                </div>
+                <div class="footer-links">
+                    <a href="https://github.com/yourusername" target="_blank">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                    <a href="mailto:your.email@example.com">
+                        <i class="fas fa-envelope"></i> Contact
+                    </a>
+                    <a href="#" onclick="window.print()">
+                        <i class="fas fa-print"></i> Print
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Hidden JSON data for JavaScript -->
+    <script id="proposals-data" type="application/json">
+        [
+  {
+    "id": "8-coral-reefs",
+    "filename": "8. Coral Reefs.docx",
+    "clean_name": "8-coral-reefs",
+    "title": "DFOT 2025",
+    "date": "2024",
+    "abstract": "Coral reefs serve a great purpose in the marine ecosystem. It has a promise of catering different, diverse species for propagation. It serves as a natural habitat for marine species in the ocean floor. However, the population of coral reefs have been significantly decreasing due to natural and man-m...",
+    "preview": "DFOT 2025 SIBOL Program: Seeding Innovation for Biorestoration of Landscape Coral Reefs TANZA NATIONAL TRADE SCHOOL - MAIN School DORMIENDO, GIAN CARLO B. GUNAS, CARL CEDRICK B. UMBANIA, RAL DAVE C. Student Researchers February 14, 2025 SUMMARY Coral reefs serve a great purpose in the marine ecosyst...",
+    "word_count": 2433,
+    "sections": 45
+  },
+  {
+    "id": "2-project-licas",
+    "filename": "2. Project LICAS.docx",
+    "clean_name": "2-project-licas",
+    "title": "PROJECT LICAS: Lowland Information and Climate Assessment System for Improved Inter-Agency Communication in Flood Mitigation",
+    "date": "2023",
+    "abstract": "Floods pose a major risk to transportation and public safety. Project LICAS is an AI-powered emergency flood response system that unites government agencies for better emergency response. This is done through mapping of flooding sites and forecast areas with hazard for flood by using previous flood ...",
+    "preview": "PROJECT LICAS: Lowland Information and Climate Assessment System for Improved Inter-Agency Communication in Flood Mitigation Division Festival of Talents TANZA NATIONAL TRADE SCHOOL - MAIN February 11, 2025 Summary Floods pose a major risk to transportation and public safety. Project LICAS is an AI-...",
+    "word_count": 2010,
+    "sections": 35
+  },
+  {
+    "id": "7-project-gaia",
+    "filename": "7. Project GAIA.docx",
+    "clean_name": "7-project-gaia",
+    "title": "PROJECT GAIA: Smart Green Area for Integrated Agriculture for Stormwater Management of Rooftop Agriculture and Vertical Farms",
+    "date": "2021",
+    "abstract": "One of the consequences of the urbanization is the gradual loss of potential agricultural lands. Farms and natural land disappearance, climate and environmental changes have caused land changes, leading to phenomena like urban heat island effect that makes the area significantly warmer than surround...",
+    "preview": "PROJECT GAIA: Smart Green Area for Integrated Agriculture for Stormwater Management of Rooftop Agriculture and Vertical Farms Division Festival of Talents Tanza National Trade School - Main February 12, 2025 SUMMARY One of the consequences of the urbanization is the gradual loss of potential agricul...",
+    "word_count": 1672,
+    "sections": 22
+  },
+  {
+    "id": "1-project-alab",
+    "filename": "1. Project ALAB.docx",
+    "clean_name": "1-project-alab",
+    "title": "PROJECT ALAB: Automated Land and Air-based Monitoring for Early Detection and Pinpointing Forest Fire Location",
+    "date": "2020",
+    "abstract": "Forest fire has become a significant issue in the Philippines, causing fatalities, health problems, and economic losses. Factors such as extreme heat, humidity, wind direction, and the slope can worsen the situation, particularly in vulnerable regions like CALABARZON, where many communities are high...",
+    "preview": "PROJECT ALAB: Automated Land and Air-based Monitoring for Early Detection and Pinpointing Forest Fire Location Division Festival of Talents TANZA NATIONAL TRADE SCHOOL - MAIN February 10, 2025 Summary Forest fire has become a significant issue in the Philippines, causing fatalities, health problems,...",
+    "word_count": 1767,
+    "sections": 28
+  },
+  {
+    "id": "4-poseidon",
+    "filename": "4. POSEIDON.docx",
+    "clean_name": "4-poseidon",
+    "title": "POSEIDON: Project Oil Spill Eradicator Integrated with AI-Based Drone Monitoring and Enhanced Bioremediation",
+    "date": "2018",
+    "abstract": "Oil spills can severely pollute marine ecosystems worldwide. Negative consequences include water degradation, damage to natural habitats, and health risks. Biodegradation, a long-term oil weathering process, has been explored as a solution. Several studies prove biodegradation rates and AI models fo...",
+    "preview": "POSEIDON: Project Oil Spill Eradicator Integrated with AI-Based Drone Monitoring and Enhanced Bioremediation Division Festival of Talents Tanza National Trade School - Main February 12, 2025 Summary Oil spills can severely pollute marine ecosystems worldwide. Negative consequences include water degr...",
+    "word_count": 1576,
+    "sections": 29
+  },
+  {
+    "id": "5-aquasafe",
+    "filename": "5. AquaSAFE.docx",
+    "clean_name": "5-aquasafe",
+    "title": "Aqua-SAFE: Strategy to Proactively Alleviate Saltwater Intrusion in Coastal Areas via AI Monitoring and Injection Wells",
+    "date": "2018",
+    "abstract": "Saltwater intrusion, defined as the encroachment of saline water into freshwater aquifers, presents an imminent danger to the Philippines\u2014an archipelagic nation that depends extensively on groundwater for domestic, agricultural, and industrial purposes. This is made worse by the over-extraction of g...",
+    "preview": "Aqua-SAFE: Strategy to Proactively Alleviate Saltwater Intrusion in Coastal Areas via AI Monitoring and Injection Wells Division Festival of Talents Tanza National Trade School - Main February 12, 2025 SUMMARY Saltwater intrusion, defined as the encroachment of saline water into freshwater aquifers,...",
+    "word_count": 2126,
+    "sections": 32
+  },
+  {
+    "id": "6-aerosolve",
+    "filename": "6. AeroSOLVE.docx",
+    "clean_name": "6-aerosolve",
+    "title": "AERO-SOLVE: A Bio-Based Program in Filtering Vehicular Emission Against Air Pollution",
+    "date": "2017",
+    "abstract": "The problem concerning air pollution in the Philippines is growing constantly. Vehicle emissions is the prominent source of air pollutant worldwide. In the Philippines, the transportation sector heavily contributes to this emission, directly affecting the environment and causing health concerns. The...",
+    "preview": "AERO-SOLVE: A Bio-Based Program in Filtering Vehicular Emission Against Air Pollution Division Festival of Talents Tanza National Trade School - Main February 12, 2025 SUMMARY The problem concerning air pollution in the Philippines is growing constantly. Vehicle emissions is the prominent source of ...",
+    "word_count": 1574,
+    "sections": 23
+  },
+  {
+    "id": "3-project-cage",
+    "filename": "3. Project CAGE.docx",
+    "clean_name": "3-project-cage",
+    "title": "PROJECT CAGE: Combined Aquaculture Growth Enclosure for Improved Water Quality and Mussel Farming",
+    "date": "2017",
+    "abstract": "Mussel population in the Philippines, particularly in Cavite, is declining due to water pollution.  Algal blooms and oxygen depletion, caused by excess nutrient run off, makes mussels harmful for ingestion, reducing its demand and affecting farmers\u2019 livelihood. PROJECT CAGE (Combined Aquaculture Gro...",
+    "preview": "PROJECT CAGE: Combined Aquaculture Growth Enclosure for Improved Water Quality and Mussel Farming Division Festival of Talents STEMAZING #7 February 7, 2025 Summary Mussel population in the Philippines, particularly in Cavite, is declining due to water pollution.  Algal blooms and oxygen depletion, ...",
+    "word_count": 1931,
+    "sections": 33
+  }
+]
+    </script>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

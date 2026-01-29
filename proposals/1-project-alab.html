@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROJECT ALAB: Automated Land and Air-based Monitoring for Early Detection and Pinpointing Forest Fire Location</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .proposal-content { 
+            max-width: 900px; 
+            margin: 0 auto; 
+            padding: 40px 20px;
+        }
+        .back-button { 
+            margin-bottom: 30px; 
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="../index.html" class="btn back-button">
+            <i class="fas fa-arrow-left"></i> Back to Proposals
+        </a>
+        
+        <article class="proposal-content">
+            <header class="proposal-header">
+                <h1>PROJECT ALAB: Automated Land and Air-based Monitoring for Early Detection and Pinpointing Forest Fire Location</h1>
+                <p class='date'><i class='fas fa-calendar'></i> 2020</p>
+                <div class="proposal-meta">
+                    <span><i class="fas fa-file-word"></i> 1767 words</span>
+                    <span><i class="fas fa-layer-group"></i> 28 sections</span>
+                </div>
+            </header>
+            
+            <div class="proposal-body">
+                <p>PROJECT ALAB: Automated Land and Air-based Monitoring for Early Detection and Pinpointing Forest Fire Location</p>
+<p>Division Festival of Talents</p>
+<p>TANZA NATIONAL TRADE SCHOOL - MAIN</p>
+<p>February 10, 2025</p>
+<p>Summary</p>
+<p>Forest fire has become a significant issue in the Philippines, causing fatalities, health problems, and economic losses. Factors such as extreme heat, humidity, wind direction, and the slope can worsen the situation, particularly in vulnerable regions like CALABARZON, where many communities are highly susceptible to forest fire. Despite efforts to reduce risks, the problem persists due to lack of monitoring devices and preventative measures.</p>
+<p>The system offers a preventative solution by pinpointing the exact location of forest fire and strategizing preemptive measures, enabling prevention of further damage to the neighboring environment or community. By using environmental and acoustic sensors to monitor the environment, ALAB passes data remotely between other devices until it can directly notify the authorities. The system is powered by a solar panel and rechargeable battery, ensuring continuous operation. This innovative solution helps in mitigating the effects of forest fires by enabling early detection of its exact location.</p>
+<p>Background of the Problem</p>
+<p>Forests are the main ecological balance contributor to nature (Watson et al., 2018). Unfortunately, this ecological balance is disturbed by fire disasters that occur not just due to natural causes, but also human-made causes and climate change (Harvey, 2016). As effects, loss of life, vegetation, reduced biodiversity, and communication failure are observed as its aftermath (Oliver et al., 2015). Thousands of forest land hectares are destroyed by fire, and in the Philippines, the increase of forest and grass fires have been reported in central and northern Philippines (Hilotin, 2024), totalling for more than 74 cases in 2024 alone (Cabrera, 2024).</p>
+<p>Several techniques are used by the authorities to detect forest fires, satellite detection being the common amongst authorities in the world (Barmpoutis et al., 2020). Few authorities use human observers as reporters of forest fires; however, these are usually ineffective, especially for the need of fast respondents. In satellite monitoring, it depends on data coming from satellite images and this technique usually has a waiting period that ranges from 12 to 48 hours (Wu et al., 2020). Furthermore, the advent of machine learning in crafting predictive models became a trend worldwide. However, despite its preventative insight for forest fire detection, it remains a challenging task, especially here in the Philippines as the wide range of data needed to feed in an algorithm to be effective is lacking.</p>
+<p>This problem necessitates a cost-effective approach that delivers fast detection, considering the local context, to avoid and mitigate the rapid spread of forest fire, so as to enhance effective respondence among authorities.</p>
+<p>Beneficiaries</p>
+<p>The unprecedented loss of forest creates a global environmental crisis. Unfavorable forest fires lead to loss of biodiversity, property, and life. If this problem is not detected and solved early, it can lead to further damage to the neighboring environment and community. Furthermore, it will be hard to recover from large forest fires that started from unexpected and uncontrolled fires.</p>
+<p>To effectively address this issue, ALAB holds significance for the following stakeholders:</p>
+<p>Bureau of Fire Protection (BFP).  This ALAB device will mitigate the effect of forest fires by helping the authorities to pinpoint the exact location of forest fires and devise a pre emptive measures. This can immensely help BFP in achieving their goals in preserving forests.</p>
+<p>Humans. Humans, while typically living far from recorded wildfires in the Philippines, are still vulnerable to potential loss of life and property. Furthermore, there are unfavorable environmental impacts caused by wildfires, such as loss in biodiversity, making it crucial to find a solution to this problem. This ALAB device can help minimize the negative effect of forest fires.</p>
+<p>Wildlife. Establishing PROJECT ALAB ensures forest monitoring and thus quicker intervention of forest fires will be possible. Early detection and immediate intervention will contribute to the protection of natural habitats and wildlife.</p>
+<p>Proposed Solution to the Problem</p>
+<p>The Philippines, located near the equator, is known for being prone to forest fire due to extreme heat and its geographical location. Most of the forest fires are far from residential areas but they still pose great risk to the environment, especially the vegetation. Pinpointing the location of these forest fires are crucial to deploy the appropriate preemptive measures. However, identifying the exact location of a forest fire can be a challenge especially when the area affected is larger. An innovative device that will detect such events has never been needed.</p>
+<p>ALAB is an automated forest fire monitoring and prevention system that uses sensors, a microcontroller, AI, and real-time data transmission to detect and alert authorities about forest fires for prompt intervention. The forest fire detection system of ALAB begins with training an AI with various data such as temperature, humidity, air condition, and past forest fire incidents to determine the locations with the higher risk of a forest fire.</p>
+<p>The device will use sensors that will monitor the environmental conditions to determine the existence of a forest fire. The ESP32 microcontroller will process all the incoming data from these sensors and if the system detects any abnormal readings—such as smoke, firecracklings, heat—it will trigger an alert. The ESP32 then either stores the data locally on an SD card or, in the case of a potential forest fire, transmits it in real time. In the case of unavailability of GSM coverage, it will use a peer to peer network to find a device with signal to send an alert via SMS.</p>
+<p>Figure 1</p>
+<p>Proposed Cluster Network Communication.</p>
+<p>ALAB will be placed in the desired location of the trained ai to ensure its effectivity. The alerts will be sent to a monitoring center who can monitor data in real time and warn forestry personnel or appropriate authorities about the forest fire. The firefighters will then have ample time to stop or prevent the forest fire from spreading.</p>
+<p>Methods</p>
+<p>The device will follow a systematic methodology.</p>
+<p>1. Search for Strategic Sites.</p>
+<p>The system will collect real-time data on weather such as atmospheric pressure, temperature, and humidity. The AI model shall further be trained upon historic forest fire data as well. This would amount to a good training dataset, combining the history and real-time information. The supervised machine learning from this system with the use of random forest or regression model using artificial intelligence would develop the model from the historical data on forest fire related to temperature, humidity, and pressure in the atmosphere to predict a probability of a forest fire. Here, supervised learning is the best fit because, using labeled data such as past weather patterns and associated forest fire, the system can learn the relationships and predict future fire events. The AI would make classification algorithms for mapping the probabilities of forest fire to determine the best location for deployment of the device.</p>
+<p>There are four major factors that affect how fast a fire moves: how much fuel there is, how wet the fuel is, the wind direction, and the slope. Any of the two factors that AI, supervised by forest surveyors, can immediately gauge that affect where the fire will move the fastest are the wind direction and slope. Thus, these factors will be considered for the strategic deployment of the device to maximize the effectiveness it brings. Moreover, this study will use Fire Information for Resource Management System (FIRMS), Moderate Resolution Imaging Spectroradiometer (MODIS) Active Fire and Thermal Anomalies, Fire CCI (European Space Agency Fire Climate Change Initiative), and MODIS Burned Area for a study period of 2015 to 2022 for better accuracy.</p>
+<p>2. System Design and Assembly.</p>
+<p>Select and gather components such as ESP32 microcontroller, sensors, ESP32-CAM, 10W solar panel, and 3.7V lithium-ion battery. Everything will be ensured to fit together. The power system consists of a 10W solar panel, a rechargeable lithium-ion battery, and a solar charge controller. The breadboard will allow us to connect all the sensors along with the ESP32. We will connect the power system to the ESP32 and place the complete configuration into a weather-proof enclosure to protect it from the external environment. We will use ESP32 to control the data collection from the sensor and use the data along with the sensor reading to detect forest fires. The device will have peer to peer communication in case of poor network signal.</p>
+<p>Figure 2</p>
+<p>Isometric View of PROJECT ALAB Prototype.</p>
+<p>Figure 3</p>
+<p>Bird’s Eye View of PROJECT ALAB Prototype.</p>
+<p>Deployment and Maintenance.</p>
+<p>The developed AI that uses real-time data regarding the weather conditions and historical data about the past occurrence of forest fires will provide location that best suits the deployment of the device.  When the location of possible sites has been found, the device will be placed in a trunk of a tree whose diameter is not less than 1.5 feet and 10 feet above the ground. When the predicted location of the AI has a drastic change, the device will be relocated to ensure its effectiveness. The device will be monitored regularly for any malfunction especially the solar panels and sensors.</p>
+<p>Figure 4</p>
+<p>PROJECT ALAB Program Flowchart</p>
+<p>Cost Analysis</p>
+<p>The cost analysis section, broken down in table 1, provides information on how the suggested solution's budget was allocated. 
+Table 1</p>
+<p>Cost Analysis</p>
+<p>The prices have been carefully and accurately estimated based on available online stores that offer the specific materials necessary for the device production. It is crucial to remember that these costs are subject to change during the resource gathering. The researchers will conduct constant price monitoring and evaluation for the materials to ensure that optimum budgeting will take place.</p>
+<p>References</p>
+<p>Barmpoutis, P., Papaioannou, P., Dimitropoulos, K., & Grammalidis, N. (2020). A review on early forest fire detection systems using optical remote sensing. Sensors, 20(22), 6442.</p>
+<p>Cabrera, R. (2024, March 5). BFP logs 74 forest fires in the Cordilleras. Philstar.com. https://www.philstar.com/nation/2024/03/06/2338454/bfp-logs-74-forest-fires-cordilleras</p>
+<p>Hilotin, J. (Ed.). (2024, April 8). Philippines: Forest fires reported on central island, northern province. Gulf News. https://gulfnews.com/world/asia/philippines/philippines-forest-fires-reported-on-central-island-northern-province-1.1712576407232.</p>
+<p>Emmy Prema, C., Vinsley, S. S., & Suresh, S. (2018). Efficient flame detection based on static and dynamic texture analysis in forest fire detection. Fire technology, 54, 255-288.</p>
+<p>Oliver, T. H., Isaac, N. J., August, T. A., Woodcock, B. A., Roy, D. B., & Bullock, J. M. (2015). Declining resilience of ecosystem functions under biodiversity loss. Nature communications, 6(1), 10122.</p>
+<p>Watson, J. E., Evans, T., Venter, O., Williams, B., Tulloch, A., Stewart, C., ... & Lindenmayer, D. (2018). The exceptional value of intact forest ecosystems. Nature ecology & evolution, 2(4), 599-610.</p>
+<p>Fu, W., Ma, J., Chen, P., & Chen, F. (2020). Remote sensing satellites for digital earth. Manual of digital earth, 55-123.</p>
+            </div>
+            
+            <footer class="proposal-footer">
+                <p>Original file: 1. Project ALAB.docx</p>
+                <a href="../uploads/1. Project ALAB.docx" class="btn" download>
+                    <i class="fas fa-download"></i> Download Original DOCX
+                </a>
+            </footer>
+        </article>
+    </div>
+    
+    <script src="../js/main.js"></script>
+</body>
+</html>
